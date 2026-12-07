@@ -5,7 +5,7 @@
 
 We build useful digital tools with a focus on clarity, accessibility, creativity, and dependable everyday experiences.
 
-**[🌤️ Explore Pond Weather](https://pond-weather.smartlama.chatgpt.site)**
+**[🌐 smartlama.app](https://smartlama.app/)** · **[🌤️ Try the Pond Weather demo](https://pond-weather.smartlama.app/)**
 
 ---
 
@@ -26,9 +26,13 @@ The project combines creative product design, multilingual support, accessibilit
 - Privacy-conscious behavior and integrity-verified application updates
 - Ongoing real-world beta testing and improvements
 
-**An early public version is available.** Development, refinement, and real-world testing are ongoing.
+**An early public demo is available.** It has fewer features than the version in development. Development, refinement, and real-world testing are ongoing.
 
-**[🌤️ View the current public version of Pond Weather](https://pond-weather.smartlama.chatgpt.site)**
+**[🌤️ Open the Pond Weather demo](https://pond-weather.smartlama.app/)**
+
+### 🪙 Pocket money app for kids | Coming soon
+
+A simple way for children to follow their allowance and learn to save.
 
 ---
 
@@ -50,3 +54,7 @@ SmartLamaHQ brings together engineering experience, technical thinking, creativi
 This GitHub profile is the home for SmartLamaHQ's software projects and technical work.
 
 More projects and development updates will be shared here as they become ready for public release.
+
+- 🌐 Website: [smartlama.app](https://smartlama.app/)
+- ✉️ Contact: [hello@smartlama.app](mailto:hello@smartlama.app)
+- ☕ Support: [Buy me a coffee](https://buymeacoffee.com/smartlama)
